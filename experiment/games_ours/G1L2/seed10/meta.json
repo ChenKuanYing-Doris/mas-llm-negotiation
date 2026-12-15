@@ -1,0 +1,15 @@
+{
+ "seed": 10,
+ "attempts": 2,
+ "feasible5": 53,
+ "feasible6": 20,
+ "original_feasible5": 57,
+ "issue_names": {
+  "A": "Location",
+  "B": "Budget",
+  "C": "Environmental Measures",
+  "D": "Social Impact Assessment",
+  "E": "Profit-sharing Scheme"
+ },
+ "level": "G1L2"
+}

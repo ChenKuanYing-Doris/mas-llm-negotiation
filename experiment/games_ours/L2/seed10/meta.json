@@ -1,0 +1,15 @@
+{
+ "seed": 10,
+ "attempts": 16,
+ "feasible5": 52,
+ "feasible6": 7,
+ "original_feasible5": 55,
+ "issue_names": {
+  "A": "Government Grant",
+  "B": "Facility Location",
+  "C": "Environmental Impact",
+  "D": "Compensation to neighbouring cities",
+  "E": "Employment Rules"
+ },
+ "level": "L2"
+}

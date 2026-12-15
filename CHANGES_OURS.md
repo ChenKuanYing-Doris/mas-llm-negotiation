@@ -1,6 +1,3 @@
 # 我們對原始程式碼的修改紀錄
 
-每次改動原始程式（FACT29 / LLM-Deliberation）時在此記一行：改了什麼、為什麼。
-
-| 日期 | 檔案 | 改了什麼 | 為什麼 |
-|---|---|---|---|
+程式碼在 `experiment/`（以 FACT29 為基礎）。逐項修改紀錄見 [experiment/CHANGES_OURS.md](experiment/CHANGES_OURS.md)。

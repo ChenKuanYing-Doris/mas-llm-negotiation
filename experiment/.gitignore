@@ -1,0 +1,16 @@
+.conda
+.vscode
+__pycache__
+*.pyc
+hf_models/
+.DS_Store
+carbon_output/
+# secrets and run outputs
+.env
+.venv/
+*.tmp
+results_full.zip
+# run outputs stay local, except the official gpt-4o-mini run (raw logs are kept, as CLAUDE.md requires)
+logs_ours/*
+!logs_ours/openai/
+!logs_ours/full_run.txt

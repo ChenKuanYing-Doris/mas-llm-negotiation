@@ -1,0 +1,13 @@
+{
+ "issue_names": {
+  "A": "Location",
+  "B": "Budget",
+  "C": "Environmental Measures",
+  "D": "Social Impact Assessment",
+  "E": "Profit-sharing Scheme"
+ },
+ "level": "G1",
+ "seed": 2,
+ "feasible5": 57,
+ "feasible6": 21
+}
