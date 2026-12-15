@@ -228,6 +228,31 @@ def test_spending_cap_holds_in_parallel(tmp_path):
     for t in ts: t.join()
     assert 0 < llm.spent() <= 0.02
 
+def test_l2b_tables_make_guessable_deals_fail():
+    """Slow (one table takes minutes to sample), so a single seed."""
+    seed = 3
+    o, g = load_game(BASE), generate.sample_l2b(seed)
+    guess = generate.guessable_deals()
+    assert len(guess) >= 10 and all(p >= generate.GUESS_Q for _, p in guess)
+    p1 = party(g, "p1")["name"]
+    for d, _ in guess:                                      # reference implementation, not the vectorised one
+        acc = by_threshold(g, d)
+        assert not passes(g, acc), d
+        assert not passes(g, dict(acc, **{p1: True})), d    # fails because of the other parties, not p1
+    five, six = feasible_counts(g)
+    assert abs(five - 55) <= 11 and six >= 1
+    for a, b in zip(o["parties"], g["parties"]):            # everything else as in L2
+        assert sum(max(v) for v in b["scores"].values()) == 100
+        assert all(generate.same_order(a["scores"][L], b["scores"][L]) for L in LETTERS)
+    assert generate.sample_l2(seed)["parties"] != g["parties"]           # L2 untouched, separate stream
+
+def test_second_version_plan_has_only_l2_based_conditions():
+    plan = run.full_plan(list(range(1, 11)), "L2B")
+    labels = {c["label"] for c, _ in plan}
+    assert len(plan) == 100 and len(labels) == 10
+    assert all(c["level"] == "L2B" and c["label"].startswith("L2B__") for c, _ in plan)
+    assert {l.replace("L2B__", "L2__") for l in labels} == {c["label"] for c, _ in run.full_plan([1]) if c["level"] == "L2"}
+
 def test_full_plan_covers_design():
     plan = run.full_plan(list(range(1, 11)))
     assert len(plan) == 210 and len({(c["label"], s) for c, s in plan}) == 210

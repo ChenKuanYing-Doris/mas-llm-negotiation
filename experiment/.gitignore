@@ -9,8 +9,10 @@ carbon_output/
 .env
 .venv/
 *.tmp
-results_full.zip
+results_*.zip
 # run outputs stay local, except the official gpt-4o-mini run (raw logs are kept, as CLAUDE.md requires)
 logs_ours/*
 !logs_ours/openai/
+!logs_ours/openai_v2/
+!logs_ours/full_run_v2.txt
 !logs_ours/full_run.txt

@@ -16,7 +16,16 @@ from ours.llm import LLM, BudgetExceeded
 
 P1 = "Eventix"
 
-def conditions(tier):
+def conditions(tier, l2="L2"):
+    """l2: which preference level the L2-based conditions use ("L2", or "L2B" for the second version)."""
+    c = _conditions(tier)
+    if l2 != "L2":
+        for x in c:
+            if x["level"] == "L2":
+                x["level"], x["label"] = l2, l2 + x["label"][2:]
+    return c
+
+def _conditions(tier):
     c = []
     if tier == 1:
         for level in ("L0", "L2"):
@@ -48,15 +57,18 @@ def calls_per_game(c):
         return 6
     return 1 + 24 + 1 + (6 if c.get("vote_rounds") else 0)
 
-def full_plan(seed_list):
+def full_plan(seed_list, l2="L2"):
     """The whole design. Required tiers for every seed first, then tier 3, controls and the second game.
-    Seed by seed, so that stopping early still leaves every condition with the same number of games."""
+    Seed by seed, so that stopping early still leaves every condition with the same number of games.
+    With l2 other than "L2", only the L2-based conditions, rebuilt on that level (second version)."""
     plan = []
     for tiers in ((1, 2), (3, 4)):
         for s in seed_list:
             done = set()
             for t in tiers:
-                for c in conditions(t):
+                for c in conditions(t, l2):
+                    if l2 != "L2" and c["level"] != l2:
+                        continue
                     if c["label"] not in done:
                         done.add(c["label"])
                         plan.append((c, s))
@@ -86,7 +98,9 @@ def import_done(run_dir, sources, model):
                 n += 1
     return n
 
-def pack(run_dir, out="results_full.zip"):
+def pack(run_dir, out=None):
+    # one zip per run folder, so packing a later run never overwrites an earlier one
+    out = out or f"results_{os.path.basename(os.path.normpath(run_dir))}.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for root, _, files in os.walk(run_dir):
             for f in files:
@@ -124,8 +138,8 @@ def run_parallel(jobs, workers, on_done, on_error):
                 f.cancel()
             raise
 
-def run_full(llm, run_dir, seed_list, workers=1):
-    plan = full_plan(seed_list)
+def run_full(llm, run_dir, seed_list, workers=1, l2="L2"):
+    plan = full_plan(seed_list, l2)
     todo = [(c, s) for c, s in plan if not os.path.exists(log_path(run_dir, c["label"], s))]
     total_left = sum(calls_per_game(c) for c, _ in todo)
     print(f"{len(plan)} games in the design, {len(plan) - len(todo)} already done, "
@@ -183,6 +197,8 @@ def main():
     ap.add_argument("cmd", choices=["tables", "check", "dry_run", "smoke", "batch", "full", "status", "pack", "judge", "summarize", "rescore"])
     ap.add_argument("--tier", type=int, default=1, choices=[1, 2, 3, 4])
     ap.add_argument("--workers", type=int, default=1, help="`full` only: games played in parallel")
+    ap.add_argument("--l2", default="L2", choices=["L2", "L2B"],
+                    help="full/status/pack: L2B = second version, only the L2-based conditions on L2B tables")
     ap.add_argument("--only", help="condition label")
     ap.add_argument("--seeds", default="1-10")
     ap.add_argument("--backend", default="mock", choices=["mock", "openai", "ollama"])
@@ -214,7 +230,7 @@ def main():
         run_dir = a.run or os.path.join("logs_ours", {"ollama": "full", "openai": "openai"}.get(a.backend, f"full_{a.backend}"))
     if a.cmd in ("status", "pack"):
         run_dir = a.run or os.path.join("logs_ours", "full")
-        plan = full_plan(seeds(a.seeds))
+        plan = full_plan(seeds(a.seeds), a.l2)
         have = [(c, s) for c, s in plan if os.path.exists(log_path(run_dir, c["label"], s))]
         print(f"{len(have)}/{len(plan)} games done")
         for label in dict.fromkeys(c["label"] for c, _ in plan):
@@ -253,7 +269,7 @@ def main():
             n = import_done(run_dir, [("logs_ours/ollama", (1,)), ("logs_ours/v2", (1, 2))], a.model)
             print(f"reused {n} finished games")
         try:
-            run_full(llm, run_dir, seeds(a.seeds), max(1, a.workers))
+            run_full(llm, run_dir, seeds(a.seeds), max(1, a.workers), a.l2)
         except BudgetExceeded as e:
             sys.exit(f"STOPPED by spending cap: {e}. Finished games are saved; raise --max_cost and run the same command again.")
         except KeyboardInterrupt:
