@@ -13,6 +13,8 @@
 
 - `experiment/`：實驗程式（張紋菱撰寫，陳冠穎補 Windows 相容、平行執行與分析修正）。用法見 [experiment/README_OURS.md](experiment/README_OURS.md)
 - `experiment/logs_ours/openai/`：正式實驗結果，gpt-4o-mini（`gpt-4o-mini-2024-07-18`），21 組條件 × 10 seed = 210 局，2026-12-16 跑完，花費 2.77 美元。每局一份原始紀錄（`seed*.json`），LLM 標記在 `seed*.claims`，彙整表為 `summary_rules.json`、`summary_llm_judge.json`，執行輸出在 `logs_ours/full_run.txt`
+- `experiment/logs_ours/openai_v2/`：第二版（L2B），100 局 1.69 美元，另外多代理人和單一 agent（6 次）各加跑 seed 11–30，0.43 美元
+- **`docs/progress_2026-12-17.md`：目前進度、結果和討論重點的摘要（先看這份）**
 - `experiment/games_ours/`：每個條件、每個 seed 實際使用的分數表
 - `docs/midterm/`：期中提案簡報與課程要求
 - `docs/chat_logs/`：先前的討論紀錄（可能有過時內容，以 CLAUDE.md 為準）

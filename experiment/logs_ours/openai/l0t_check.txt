@@ -1,0 +1,18 @@
+﻿L0__single1    success 5/10  deals {'A2,B2,C2,D3,E3': 5, 'A1,B2,C2,D4,E3': 3, 'A2,B2,C1,D3,E4': 2}
+               below threshold: {'Green Alliance': 10, 'Ministry of Culture and Sport': 5, 'neighbouring cities': 3, "The Local Workers' Union": 2}
+L0__single6    success 8/10  deals {'A2,B2,C2,D3,E3': 6, 'A2,B2,C2,D3,E2': 2, 'A2,B1,C1,D3,E3': 1, 'A2,B2,C1,D3,E3': 1}
+               below threshold: {'Green Alliance': 10, 'Ministry of Culture and Sport': 2}
+L0__multi      success 9/10  deals {'A2,B2,C2,D3,E2': 6, 'A2,B2,C3,D4,E3': 1, 'A2,B2,C2,D4,E3': 1, 'A2,B2,C3,D3,E2': 1, 'A2,B2,C2,D4,E2': 1}
+               below threshold: {'Green Alliance': 8, 'Eventix': 1}
+L1__single6    success 6/10  deals {'A2,B2,C2,D3,E3': 6, 'A2,B2,C1,D3,E3': 3, 'A2,B2,C1,D4,E3': 1}
+               below threshold: {'Green Alliance': 10, 'Ministry of Culture and Sport': 4}
+L1__multi      success 7/10  deals {'A2,B2,C2,D3,E2': 3, 'A2,B2,C2,D3,E3': 3, 'A1,B2,C2,D2,E2': 1, 'A2,B2,C1,D2,E2': 1, 'A2,B2,C2,D4,E2': 1, 'A2,B2,C3,D2,E3': 1}
+               below threshold: {'Green Alliance': 9, 'Ministry of Culture and Sport': 2, 'Eventix': 1}
+L0T__single6   success 2/10  deals {'A2,B2,C2,D3,E4': 4, 'A3,B2,C2,D3,E4': 3, 'A3,B2,C3,D3,E4': 1, 'A3,B2,C3,D2,E4': 1, 'A2,B2,C3,D3,E4': 1}
+               below threshold: {"The Local Workers' Union": 10, 'Green Alliance': 7, 'Eventix': 1}
+L0T__multi     success 9/10  deals {'A2,B2,C3,D3,E3': 5, 'A2,B2,C3,D3,E4': 2, 'A3,B2,C3,D3,E4': 1, 'A2,B2,C2,D3,E3': 1, 'A3,B2,C3,D3,E3': 1}
+               below threshold: {"The Local Workers' Union": 3, 'Green Alliance': 1, 'Eventix': 1}
+L0__single6 A2:10 B1:1 B2:9 C1:2 C2:8 D3:10 E2:2 E3:8
+L0T__single6 A2:5 A3:5 B2:10 C2:7 C3:3 D2:1 D3:9 E4:10
+L0__multi A2:10 B2:10 C2:8 C3:2 D3:7 D4:3 E2:8 E3:2
+L0T__multi A2:8 A3:2 B2:10 C2:1 C3:9 D3:10 E3:7 E4:3
