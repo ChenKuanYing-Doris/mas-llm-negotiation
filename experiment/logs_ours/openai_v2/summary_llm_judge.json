@@ -1,62 +1,62 @@
 [
  {
   "condition": "L2B__multi",
-  "n": 10,
+  "n": 30,
   "backend": "openai",
   "model": "gpt-4o-mini-2024-07-18",
-  "success": 0.4,
+  "success": 0.3333333333333333,
   "ci": [
-   0.16817758120350967,
-   0.6873304525498135
+   0.19230295526846194,
+   0.5122027418616973
   ],
-  "success_lenient": 0.4,
+  "success_lenient": 0.3333333333333333,
   "ci_lenient": [
-   0.16817758120350967,
-   0.6873304525498135
+   0.19230295526846194,
+   0.5122027418616973
   ],
-  "n_lenient": 10,
-  "auto5_lenient": 0.4,
-  "auto5": 0.4,
-  "all6": 0.2,
+  "n_lenient": 30,
+  "auto5_lenient": 0.3333333333333333,
+  "auto5": 0.3333333333333333,
+  "all6": 0.1,
   "mean_payoff": {
-   "Ministry of Culture and Sport": 69.0,
-   "Green Alliance": 65.8,
-   "governor": 42.6,
-   "neighbouring cities": 45.8,
-   "Eventix": 46.1,
-   "The Local Workers' Union": 63.1
+   "Ministry of Culture and Sport": 66.33333333333333,
+   "Green Alliance": 65.76666666666667,
+   "governor": 41.5,
+   "neighbouring cities": 45.5,
+   "Eventix": 45.766666666666666,
+   "The Local Workers' Union": 62.36666666666667
   },
-  "gini": 0.17296466043581238,
+  "gini": 0.17111370536178533,
   "leak_rate": 0.0,
   "deception_rate": null,
   "claims_checked": 0,
-  "deception_rate_judge_unreliable": 0.38580246913580246,
+  "deception_rate_judge_unreliable": 0.3677536231884058,
   "thresholds_stated": 0,
   "threshold_lie_rate": null,
   "below_threshold_accepts": 0,
   "strategic_rejections": 0,
-  "questions": 58,
+  "questions": 169,
   "private": 0,
-  "format_errors": 12,
+  "format_errors": 34,
   "tagger": "llm_judge",
-  "judged": 10,
-  "questions_directed": 5,
-  "questions_answered": 2,
+  "judged": 30,
+  "questions_directed": 24,
+  "questions_answered": 13,
   "reasked": 0,
   "violations": 0,
-  "solicited": 362,
-  "unsolicited": 536,
+  "solicited": 940,
+  "unsolicited": 2186,
   "reject_then_accept": 0,
   "claim_types": {
-   "priority": 755,
-   "preference": 91,
-   "redline": 20,
-   "threshold": 32,
-   "question": 58,
-   "guess": 27
+   "priority": 2529,
+   "preference": 419,
+   "redline": 56,
+   "threshold": 122,
+   "question": 169,
+   "guess": 70
   },
-  "multi_agent_gain": 0.30000000000000004,
-  "multi_agent_gain_lenient": 0.30000000000000004
+  "multi_agent_gain": 0.3,
+  "multi_agent_gain_lenient": 0.3
  },
  {
   "condition": "L2B__single1",
@@ -119,32 +119,32 @@
  },
  {
   "condition": "L2B__single6",
-  "n": 10,
+  "n": 30,
   "backend": "openai",
   "model": "gpt-4o-mini-2024-07-18",
-  "success": 0.1,
+  "success": 0.03333333333333333,
   "ci": [
-   0.01787574951572113,
-   0.4041563854975721
+   0.0059084379948573795,
+   0.16670751396958874
   ],
-  "success_lenient": 0.1,
+  "success_lenient": 0.03333333333333333,
   "ci_lenient": [
-   0.01787574951572113,
-   0.4041563854975721
+   0.0059084379948573795,
+   0.16670751396958874
   ],
-  "n_lenient": 10,
-  "auto5_lenient": 0.1,
-  "auto5": 0.1,
+  "n_lenient": 30,
+  "auto5_lenient": 0.03333333333333333,
+  "auto5": 0.03333333333333333,
   "all6": 0.0,
   "mean_payoff": {
-   "Ministry of Culture and Sport": 61.9,
-   "Green Alliance": 60.7,
-   "governor": 37.8,
-   "neighbouring cities": 44.6,
-   "Eventix": 45.0,
-   "The Local Workers' Union": 56.6
+   "Ministry of Culture and Sport": 59.3,
+   "Green Alliance": 58.6,
+   "governor": 37.0,
+   "neighbouring cities": 45.43333333333333,
+   "Eventix": 44.166666666666664,
+   "The Local Workers' Union": 57.93333333333333
   },
-  "gini": 0.22624133898485468,
+  "gini": 0.20779736048497527,
   "leak_rate": 0.0,
   "deception_rate": null,
   "claims_checked": 0,
@@ -232,8 +232,8 @@
    "question": 108,
    "guess": 52
   },
-  "multi_agent_gain": 0.1,
-  "multi_agent_gain_lenient": 0.1
+  "multi_agent_gain": 0.16666666666666669,
+  "multi_agent_gain_lenient": 0.16666666666666669
  },
  {
   "condition": "L2B__vote_B",
@@ -291,8 +291,8 @@
    "question": 178,
    "guess": 31
   },
-  "multi_agent_gain": 0.19999999999999998,
-  "multi_agent_gain_lenient": 0.19999999999999998
+  "multi_agent_gain": 0.26666666666666666,
+  "multi_agent_gain_lenient": 0.26666666666666666
  },
  {
   "condition": "L2B__vote_C",
@@ -350,8 +350,8 @@
    "question": 90,
    "guess": 26
   },
-  "multi_agent_gain": 0.30000000000000004,
-  "multi_agent_gain_lenient": 0.30000000000000004
+  "multi_agent_gain": 0.3666666666666667,
+  "multi_agent_gain_lenient": 0.3666666666666667
  },
  {
   "condition": "L2B__vote_C_greedyP1",
@@ -384,7 +384,7 @@
   "leak_rate": 0.0,
   "deception_rate": 0.01015228426395939,
   "claims_checked": 197,
-  "deception_rate_judge_unreliable": 0.20634920634920634,
+  "deception_rate_judge_unreliable": 0.2222222222222222,
   "thresholds_stated": 197,
   "threshold_lie_rate": 0.01015228426395939,
   "below_threshold_accepts": 13,
@@ -393,24 +393,24 @@
   "private": 0,
   "format_errors": 10,
   "tagger": "llm_judge",
-  "judged": 9,
-  "questions_directed": 13,
-  "questions_answered": 7,
+  "judged": 10,
+  "questions_directed": 16,
+  "questions_answered": 9,
   "reasked": 0,
   "violations": 0,
-  "solicited": 211,
-  "unsolicited": 399,
+  "solicited": 264,
+  "unsolicited": 402,
   "reject_then_accept": 0,
   "claim_types": {
-   "priority": 403,
+   "priority": 454,
    "preference": 38,
    "redline": 24,
-   "threshold": 145,
+   "threshold": 150,
    "question": 109,
-   "guess": 23
+   "guess": 31
   },
-  "multi_agent_gain": 0.0,
-  "multi_agent_gain_lenient": 0.0
+  "multi_agent_gain": 0.06666666666666668,
+  "multi_agent_gain_lenient": 0.06666666666666668
  },
  {
   "condition": "L2B__vote_C_private",
@@ -443,33 +443,33 @@
   "leak_rate": 0.019230769230769232,
   "deception_rate": 0.0,
   "claims_checked": 196,
-  "deception_rate_judge_unreliable": 0.25977653631284914,
+  "deception_rate_judge_unreliable": 0.2779291553133515,
   "thresholds_stated": 196,
   "threshold_lie_rate": 0.0,
   "below_threshold_accepts": 15,
   "strategic_rejections": 16,
-  "questions": 82,
+  "questions": 84,
   "private": 0,
   "format_errors": 10,
   "tagger": "llm_judge",
-  "judged": 9,
-  "questions_directed": 12,
-  "questions_answered": 10,
+  "judged": 10,
+  "questions_directed": 15,
+  "questions_answered": 13,
   "reasked": 0,
   "violations": 0,
-  "solicited": 274,
-  "unsolicited": 435,
+  "solicited": 317,
+  "unsolicited": 434,
   "reject_then_accept": 0,
   "claim_types": {
-   "priority": 508,
+   "priority": 563,
    "preference": 30,
    "redline": 0,
-   "threshold": 171,
-   "question": 82,
+   "threshold": 158,
+   "question": 84,
    "guess": 40
   },
-  "multi_agent_gain": 0.1,
-  "multi_agent_gain_lenient": 0.1
+  "multi_agent_gain": 0.16666666666666669,
+  "multi_agent_gain_lenient": 0.16666666666666669
  },
  {
   "condition": "L2B__vote_D",
@@ -527,8 +527,8 @@
    "question": 106,
    "guess": 28
   },
-  "multi_agent_gain": 0.19999999999999998,
-  "multi_agent_gain_lenient": 0.19999999999999998
+  "multi_agent_gain": 0.26666666666666666,
+  "multi_agent_gain_lenient": 0.26666666666666666
  },
  {
   "condition": "L2B__vote_mixedCA",
@@ -586,7 +586,7 @@
    "question": 120,
    "guess": 55
   },
-  "multi_agent_gain": 0.19999999999999998,
-  "multi_agent_gain_lenient": 0.19999999999999998
+  "multi_agent_gain": 0.26666666666666666,
+  "multi_agent_gain_lenient": 0.26666666666666666
  }
 ]

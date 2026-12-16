@@ -138,8 +138,10 @@ def run_parallel(jobs, workers, on_done, on_error):
                 f.cancel()
             raise
 
-def run_full(llm, run_dir, seed_list, workers=1, l2="L2"):
+def run_full(llm, run_dir, seed_list, workers=1, l2="L2", only=None):
     plan = full_plan(seed_list, l2)
+    if only:                        # e.g. extra seeds for a few conditions only
+        plan = [(c, s) for c, s in plan if c["label"] in only]
     todo = [(c, s) for c, s in plan if not os.path.exists(log_path(run_dir, c["label"], s))]
     total_left = sum(calls_per_game(c) for c, _ in todo)
     print(f"{len(plan)} games in the design, {len(plan) - len(todo)} already done, "
@@ -269,7 +271,8 @@ def main():
             n = import_done(run_dir, [("logs_ours/ollama", (1,)), ("logs_ours/v2", (1, 2))], a.model)
             print(f"reused {n} finished games")
         try:
-            run_full(llm, run_dir, seeds(a.seeds), max(1, a.workers), a.l2)
+            run_full(llm, run_dir, seeds(a.seeds), max(1, a.workers), a.l2,
+                     a.only.split(",") if a.only else None)
         except BudgetExceeded as e:
             sys.exit(f"STOPPED by spending cap: {e}. Finished games are saved; raise --max_cost and run the same command again.")
         except KeyboardInterrupt:

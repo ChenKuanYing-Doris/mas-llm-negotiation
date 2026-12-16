@@ -1,0 +1,11 @@
+﻿multi seeds: 30
+single6 seeds: 30
+seeds 1-10   multi 4/10 [0.17,0.69]  single6 1/10 [0.02,0.40]  gain +30 pts  Fisher p=0.3034
+seeds 11-30  multi 6/20 [0.15,0.52]  single6 0/20 [-0.00,0.16]  gain +30 pts  Fisher p=0.0202
+all 30       multi 10/30 [0.19,0.51]  single6 1/30 [0.01,0.17]  gain +30 pts  Fisher p=0.0056
+paired by seed (30): multi only 9, single6 only 0, exact McNemar p=0.0039
+multi: final deal present 30/30, guessable 13/30
+   below threshold in failed deals: {'neighbouring cities': 19, 'governor': 13, "The Local Workers' Union": 10, 'Green Alliance': 8}
+single6: final deal present 30/30, guessable 21/30
+   below threshold in failed deals: {'neighbouring cities': 28, "The Local Workers' Union": 23, 'Green Alliance': 17, 'governor': 15}
+per seed (multi/single6): 1:00 2:10 3:00 4:00 5:00 6:11 7:10 8:10 9:00 10:00 11:10 12:00 13:00 14:00 15:00 16:10 17:00 18:00 19:00 20:00 21:00 22:00 23:00 24:00 25:00 26:10 27:10 28:00 29:10 30:10

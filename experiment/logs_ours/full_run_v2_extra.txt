@@ -1,0 +1,44 @@
+﻿40 games in the design, 0 already done, 640 model calls left, 10 in parallel
+[1/40] L2B__single6             seed 15  success=False lenient=False  about 1.1 h left
+[2/40] L2B__single6             seed 14  success=False lenient=False  about 0.6 h left
+[3/40] L2B__single6             seed 12  success=False lenient=False  about 0.4 h left
+[4/40] L2B__single6             seed 11  success=False lenient=False  about 0.3 h left
+[5/40] L2B__single6             seed 13  success=False lenient=False  about 0.3 h left
+[6/40] L2B__single6             seed 16  success=False lenient=False  about 0.4 h left
+[7/40] L2B__single6             seed 17  success=False lenient=False  about 0.3 h left
+[8/40] L2B__single6             seed 18  success=False lenient=False  about 0.4 h left
+[9/40] L2B__multi               seed 11  success=True lenient=True  about 0.3 h left
+[10/40] L2B__multi               seed 13  success=False lenient=False  about 0.2 h left
+[11/40] L2B__multi               seed 14  success=False lenient=False  about 0.2 h left
+[12/40] L2B__multi               seed 15  success=False lenient=False  about 0.1 h left
+[13/40] L2B__multi               seed 12  success=False lenient=False  about 0.1 h left
+[14/40] L2B__single6             seed 19  success=False lenient=False  about 0.1 h left
+[15/40] L2B__single6             seed 20  success=False lenient=False  about 0.1 h left
+[16/40] L2B__multi               seed 16  success=True lenient=True  about 0.1 h left
+[17/40] L2B__single6             seed 21  success=False lenient=False  about 0.1 h left
+[18/40] L2B__single6             seed 22  success=False lenient=False  about 0.1 h left
+[19/40] L2B__multi               seed 17  success=False lenient=False  about 0.1 h left
+[20/40] L2B__multi               seed 18  success=False lenient=False  about 0.1 h left
+[21/40] L2B__single6             seed 23  success=False lenient=False  about 0.1 h left
+[22/40] L2B__multi               seed 19  success=False lenient=False  about 0.1 h left
+[23/40] L2B__single6             seed 24  success=False lenient=False  about 0.1 h left
+[24/40] L2B__single6             seed 25  success=False lenient=False  about 0.1 h left
+[25/40] L2B__single6             seed 26  success=False lenient=False  about 0.1 h left
+[26/40] L2B__single6             seed 27  success=False lenient=False  about 0.1 h left
+[27/40] L2B__multi               seed 21  success=False lenient=False  about 0.1 h left
+[28/40] L2B__multi               seed 22  success=False lenient=False  about 0.1 h left
+[29/40] L2B__multi               seed 20  success=False lenient=False  about 0.0 h left
+[30/40] L2B__single6             seed 28  success=False lenient=False  about 0.0 h left
+[31/40] L2B__multi               seed 23  success=False lenient=False  about 0.0 h left
+[32/40] L2B__single6             seed 29  success=False lenient=False  about 0.0 h left
+[33/40] L2B__multi               seed 24  success=False lenient=False  about 0.0 h left
+[34/40] L2B__multi               seed 25  success=False lenient=False  about 0.0 h left
+[35/40] L2B__single6             seed 30  success=False lenient=False  about 0.0 h left
+[36/40] L2B__multi               seed 26  success=True lenient=True  about 0.0 h left
+[37/40] L2B__multi               seed 27  success=True lenient=True  about 0.0 h left
+[38/40] L2B__multi               seed 28  success=False lenient=False  about 0.0 h left
+[39/40] L2B__multi               seed 29  success=True lenient=True  about 0.0 h left
+[40/40] L2B__multi               seed 30  success=True lenient=True  about 0.0 h left
+labelling messages with the model (judge)...
+
+finished: 40/40 games. Results packed in results_openai_v2.zip

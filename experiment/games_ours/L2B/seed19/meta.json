@@ -1,0 +1,39 @@
+{
+ "seed": 19,
+ "attempts": 181956,
+ "feasible5": 54,
+ "feasible6": 2,
+ "original_feasible5": 55,
+ "l2b_version": 2,
+ "guessable_q": 0.4,
+ "guessable_n": 400,
+ "guessable": [
+  "A2,B2,C2,D4,E3",
+  "A3,B2,C2,D4,E3",
+  "A2,B2,C2,D3,E3",
+  "A2,B2,C2,D3,E4",
+  "A1,B2,C3,D4,E4",
+  "A2,B2,C2,D4,E4",
+  "A3,B2,C2,D4,E4",
+  "A2,B2,C3,D4,E4",
+  "A3,B2,C2,D3,E3",
+  "A3,B2,C1,D3,E3",
+  "A3,B2,C2,D3,E4",
+  "A2,B2,C2,D2,E4",
+  "A3,B2,C1,D4,E3",
+  "A1,B2,C3,D3,E4",
+  "A1,B2,C2,D3,E3",
+  "A1,B2,C2,D3,E4",
+  "A2,B3,C2,D4,E4",
+  "A2,B2,C1,D3,E3",
+  "A2,B2,C3,D3,E4"
+ ],
+ "issue_names": {
+  "A": "Government Grant",
+  "B": "Facility Location",
+  "C": "Environmental Impact",
+  "D": "Compensation to neighbouring cities",
+  "E": "Employment Rules"
+ },
+ "level": "L2B"
+}
